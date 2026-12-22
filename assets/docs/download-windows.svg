@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="68" viewBox="0 0 254 68" role="img" aria-labelledby="title">
+  <title id="title">下载 Windows 版 Pinly，适用于 x64 电脑，免安装 ZIP 格式</title>
+  <rect x=".5" y=".5" width="253" height="67" rx="14" fill="#165acc" stroke="#427cea"/>
+  <path fill="#fff" d="M18 20h13v13H18zm15 0h13v13H33zM18 35h13v13H18zm15 0h13v13H33z"/>
+  <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M231 24v13m-5-5 5 5 5-5m-12 10h14"/>
+  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" fill="#fff">
+    <text x="64" y="30" font-size="18" font-weight="600">下载 Windows 版</text>
+    <text x="64" y="50" font-size="12" fill="#e6efff">x64 · 免安装 ZIP</text>
+  </g>
+</svg>

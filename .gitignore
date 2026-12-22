@@ -1,0 +1,28 @@
+# Pinly 公开下载仓库
+# 默认忽略所有文件，只提交下方列出的安装包、说明和展示素材。
+# 源码、单独的 EXE、macOS 视频和本地开发文件均留在本机。
+*
+
+# 仓库说明
+!/.gitignore
+!/README.md
+
+# 安装包改名时，请同步更新这里和 README 中的下载链接。
+!/Pinly.dmg
+!/Pinly-0.1.0-local.4-win-x64.zip
+
+# 应用标志和 Windows 演示视频
+!/assets/
+!/assets/logo.png
+!/assets/Pinly_Windows_Promo.mp4
+
+# 下载按钮、深色模式图标、视频预览和功能插图
+!/assets/docs/
+!/assets/docs/download-macos.svg
+!/assets/docs/download-windows.svg
+!/assets/docs/pinly-icon.png
+!/assets/docs/windows-demo.webp
+!/assets/docs/macos_overview.png
+!/assets/docs/macos_editing.png
+!/assets/docs/macos_opacity.png
+!/assets/docs/macos_themes.png

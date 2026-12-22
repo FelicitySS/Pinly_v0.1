@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="68" viewBox="0 0 254 68" role="img" aria-labelledby="title">
+  <title id="title">下载 macOS 版 Pinly，适用于搭载 Apple 芯片的 macOS 14 及以上版本，DMG 格式</title>
+  <rect x=".5" y=".5" width="253" height="67" rx="14" fill="#191c25" stroke="#525966"/>
+  <g fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="18" y="22" width="29" height="20" rx="2.5" stroke-width="2.2"/>
+    <path d="M14 45h37l-2.5 2H16.5z" fill="#fff"/>
+    <path d="M30 24h5" stroke-width="1.7"/>
+    <path d="M231 24v13m-5-5 5 5 5-5m-12 10h14" stroke-width="2"/>
+  </g>
+  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" fill="#fff">
+    <text x="64" y="30" font-size="18" font-weight="600">下载 macOS 版</text>
+    <text x="64" y="50" font-size="12" fill="#d7dce6">14+ · Apple 芯片 · DMG</text>
+  </g>
+</svg>
